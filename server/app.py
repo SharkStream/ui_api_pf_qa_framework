@@ -56,7 +56,7 @@ def require_auth(f):
     return wrapper
 
 
-@app.route("/login", methods=["POST"])
+@app.route("/auth/login", methods=["POST"])
 def login():
     if not request.is_json:
         return jsonify({"error": "expected JSON body"}), 400
