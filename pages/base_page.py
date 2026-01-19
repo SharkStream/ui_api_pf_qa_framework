@@ -71,3 +71,6 @@ class BasePage:
     
     def verify_text_present(self, text: str) -> None:
         expect(self.page.get_by_text(text, exact=True)).to_be_visible()
+
+    def verify_link_present(self, link_text: str) -> None:
+        expect(self.page.get_by_role("link", name=link_text)).to_be_visible()

@@ -6,7 +6,8 @@ Feature: UI Demo feature
 	Scenario Outline: Demo scenario
 		Given I am on the login page by logging in through "<username>" user
 		Then I can see the welcome dashboard with "<username>" user
+		Then I can see "<link>" link on the page
 
 		Examples:
-			| username   |
-			| practice |
+			| username | link |
+			| practice | Logout |
