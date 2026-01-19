@@ -1,13 +1,5 @@
-import os
-import json
 from helpers.constants.constants import RESOURCES
 from pathlib import Path
-
-def read_json_file(file_path: str) -> str:
-    if os.path.exists(file_path):
-        with open(file_path, 'r') as file:
-            return json.load(file)
-    return {}
 
 
 def get_abs_file_path(pattern, elative_path=RESOURCES) -> str:

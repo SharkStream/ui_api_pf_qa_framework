@@ -1,7 +1,8 @@
 import os
 import re
 from helpers.constants.constants import RESOURCES
-from utils.file_handle import get_abs_file_path, read_json_file
+from utils.common import read_json_file
+from utils.file_handle import get_abs_file_path
 
 OPTIONAL_FIELD_PREFIX = "##"
 OPTIONAL_LIST_FIELD_PREFIX = "##[]"

@@ -3,7 +3,7 @@ import json
 import parse
 from behave import *
 from utils.schema_validation import validate_json_schema, get_schema_response
-from utils.str_handle import get_keys_value, value_handler, resolve_data, get_context_var_by_key
+from utils.str_handle import get_keys_value, value_handler, resolve_data, get_context_value_by_key
 from utils.file_handle import get_abs_file_path
 from utils.decorator import resolve_vars
 
@@ -71,7 +71,7 @@ def step_set_variable(context, scope, arg, value):
     if value.startswith("$."):
         actual_value = get_keys_value(value.replace("$.", ""), context.response.json())
     elif value.startswith("$"):
-        actual_value = get_context_var_by_key(context, value)
+        actual_value = get_context_value_by_key(context, value)
     else:
         actual_value = value
     if scope == "global":
@@ -81,7 +81,7 @@ def step_set_variable(context, scope, arg, value):
     else:
         context.scenario.store[arg] = actual_value
 
-@Given(r'url\s+"(?P<endpoint>[^"]+)"(?P:\s*\+\s*(?P<value>.+))?')
+@Given(r'url\s+"(?P<endpoint>[^"]+)"(?:\s*\+\s*(?P<value>.+))?')
 def step_set_url(context, endpoint, value=None):
     endpoint_value = [context.endpoints.get(endpoint, endpoint)]
     if value is None:

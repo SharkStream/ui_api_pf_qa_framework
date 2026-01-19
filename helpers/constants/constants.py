@@ -1,5 +1,5 @@
 import os.path
-from utils.file_handle import read_json_file
+from utils.common import read_json_file
 from utils.str_handle import wrap_namespace
 
 PRO_DIR = os.getcwd()
@@ -19,4 +19,4 @@ TRACES_VIDEOS_DIR = os.path.join(TRACES_DIR, "videos")
 # Env Config
 ENV_CONFIG_JSON = wrap_namespace(read_json_file(os.path.join(RESOURCES, "generic", 'env.json')))
 ENDPOINTS_CONFIG_JSON = wrap_namespace(read_json_file(os.path.join(RESOURCES, "generic", 'endpoints.json')))
-USERS_CONFIG_JSON = wrap_namespace(read_json_file(os.path.join(RESOURCES, "generic", 'users.json')))
+USERS_CONFIG_JSON = wrap_namespace(read_json_file(os.path.join(RESOURCES, "generic", 'login.json')))

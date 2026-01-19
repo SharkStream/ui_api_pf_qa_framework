@@ -1,5 +1,5 @@
 import os
-from constants.constants import SCREENSHOTS_DIR, REPORTS, WORKER_DIR, ALLURE_RESULTS_DIR
+from helpers.constants.constants import SCREENSHOTS_DIR, REPORTS, WORKER_DIR, ALLURE_RESULTS_DIR
 from utils.logger import log_info_emoji
 
 

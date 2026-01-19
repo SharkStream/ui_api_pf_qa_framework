@@ -59,3 +59,4 @@ if __name__ == "__main__":
     print(f"Encrypted: {encrypted}")
     decrypted = decrypt(encrypted)
     print(f"Decrypted: {decrypted}")
+    print(encrypt("SuperSecretPassword!"))

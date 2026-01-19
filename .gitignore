@@ -8,6 +8,7 @@ __pycache__/
 
 # Distribution / packaging
 .Python
+.vscode
 build/
 develop-eggs/
 dist/
@@ -20,6 +21,7 @@ parts/
 sdist/
 var/
 wheels/
+reports/
 share/python-wheels/
 *.egg-info/
 .installed.cfg

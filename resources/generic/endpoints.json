@@ -1,8 +1,6 @@
 {
     "context": {},
     "endpoints": {
-        "login": "/auth/login",
-        "items": "/get/list",
-        "item_detail": "/get/list/${item_id}"
+        "login": "/login"
     }
 }

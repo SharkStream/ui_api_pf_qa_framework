@@ -1,4 +1,5 @@
 from .login_page import LoginPage
+from .secure_page import SecurePage
 
 class PageFactory:
     
@@ -7,9 +8,14 @@ class PageFactory:
         return LoginPage(context.page, context)
     
     @staticmethod
+    def get_secure_page(context):
+        return SecurePage(context.page, context)
+    
+    @staticmethod
     def get_page(page_name: str, context):
         page_map = {
-            'login': LoginPage
+            'login': LoginPage,
+            'secure': SecurePage
         }
         
         if page_name not in page_map:

@@ -1,5 +1,6 @@
+from pydoc import text
 import playwright.sync_api
-from playwright.sync_api import Page
+from playwright.sync_api import Page, expect
 import logging
 
 from utils.logger import log_info_emoji
@@ -66,4 +67,7 @@ class BasePage:
         return self.page.text_content(selector)
     
     def get_page_text(self) -> str:
-        return self.page.content().lower() 
+        return self.page.content().lower()
+    
+    def verify_text_present(self, text: str) -> None:
+        expect(self.page.get_by_text(text, exact=True)).to_be_visible()

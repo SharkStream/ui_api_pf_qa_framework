@@ -26,7 +26,7 @@ def resolve_data(context, data):
     return data
 
 
-def value_handle(value: str, context):
+def value_handler(value: str, context):
     if value.startswith("$"):
         keys = value.split(".", 1)
         response = context.store.response.get(keys[0].replace("$", ""))
